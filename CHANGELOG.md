@@ -1,3 +1,9 @@
+## [2.2.11](https://github.com/truss44/files2prompt/compare/v2.2.10...v2.2.11) (2026-12-07)
+
+### Bug Fixes
+
+* **build:** bump docker pnpm to 12.26.0 to match packageManager ([4c3b7e5](https://github.com/truss44/files2prompt/commit/4c3b7e5a7255332d698e0804d95568d80171774c))
+
 ## [2.2.10](https://github.com/truss44/files2prompt/compare/v2.2.9...v2.2.10) (2026-11-24)
 
 ### Bug Fixes
