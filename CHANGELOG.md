@@ -1,3 +1,9 @@
+## [2.2.12](https://github.com/truss44/files2prompt/compare/v2.2.11...v2.2.12) (2026-12-08)
+
+### Bug Fixes
+
+* **deps:** patch vulnerable transitive dependencies ([#107](https://github.com/truss44/files2prompt/issues/107)) ([e2ba0bb](https://github.com/truss44/files2prompt/commit/e2ba0bb77412d6efe846b1fab8ae2d3c773f29c0))
+
 ## [2.2.11](https://github.com/truss44/files2prompt/compare/v2.2.10...v2.2.11) (2026-12-07)
 
 ### Bug Fixes
