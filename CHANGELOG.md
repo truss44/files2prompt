@@ -1,3 +1,9 @@
+## [2.2.13](https://github.com/truss44/files2prompt/compare/v2.2.12...v2.2.13) (2026-12-12)
+
+### Bug Fixes
+
+* **style:** remove em and en dashes across the codebase ([8b41840](https://github.com/truss44/files2prompt/commit/8b41840e89a0d2b6900334e83220aae3c5f3decd))
+
 ## [2.2.12](https://github.com/truss44/files2prompt/compare/v2.2.11...v2.2.12) (2026-12-08)
 
 ### Bug Fixes
