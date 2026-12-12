@@ -1,11 +1,11 @@
 # Commands & CLI Reference
 
 ## Development
-- `pnpm build` — `rm -rf dist && tsc`
-- `pnpm dev -- [opts] [paths...]` — run from source via `tsx src/index.ts`
-- `pnpm start -- [opts] [paths...]` — run built `dist/cli.js`
-- `pnpm test` / `pnpm test:watch` / `pnpm test:coverage` — vitest (globals enabled)
-- `pnpm release` — semantic-release (runs in CI on `main`)
+- `pnpm build` - `rm -rf dist && tsc`
+- `pnpm dev -- [opts] [paths...]` - run from source via `tsx src/index.ts`
+- `pnpm start -- [opts] [paths...]` - run built `dist/cli.js`
+- `pnpm test` / `pnpm test:watch` / `pnpm test:coverage` - vitest (globals enabled)
+- `pnpm release` - semantic-release (runs in CI on `main`)
 
 ## CLI Usage
 ```
@@ -44,6 +44,6 @@ find . -name "*.ts" -print0 | files2prompt -c -e ts -0   # stdin + NUL
 ```
 
 ## Gotchas
-- `node -c` is Node's own flag — use `files2prompt -c` or `node dist/cli.js -c`.
+- `node -c` is Node's own flag - use `files2prompt -c` or `node dist/cli.js -c`.
 - `--max-size` suffixes are case-insensitive: `200k`, `5m`, `1g`.
 - Extensions are normalized to leading-dot form internally.

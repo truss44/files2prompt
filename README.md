@@ -12,7 +12,7 @@ This is a Node.js/TypeScript application inspired by [files-to-prompt](https://g
 - **Ignore Support**: Respects `.gitignore` (accumulates rules recursively) and custom fnmatch patterns (`*` and `?` wildcards).
 - **Output Formats**:
   - **Default**: Simple filename + separator + content (human-readable).
-  - **XML (`--cxml`)**: Structured `<documents>` wrapper with indexed `<document>` tags, `<source>` path, and `<document_content>`. Optimized for LLMs—simple tags, no heavy escaping, line-number support for precise referencing in prompts (e.g., "Refer to line 42 in document 3").
+  - **XML (`--cxml`)**: Structured `<documents>` wrapper with indexed `<document>` tags, `<source>` path, and `<document_content>`. Optimized for LLMs-simple tags, no heavy escaping, line-number support for precise referencing in prompts (e.g., "Refer to line 42 in document 3").
   - **Markdown (`--markdown`)**: Fenced code blocks with automatic language detection (e.g., ```python).
 - **Stdin Input**: Read paths from stdin (whitespace or NUL-separated for tools like `find` or `git ls-files`).
 - **Line Numbers**: Optional prefixed numbers for code analysis.
@@ -239,7 +239,7 @@ If content has conflicting tags, consider post-processing or using Markdown inst
 - Encoding Errors: Non-UTF8 files (e.g., binaries) are skipped with a warning to stderr.
 - Stdin on Windows: Use type file.txt | files2prompt or PowerShell equivalents. For NUL, ensure tools output \0.
 - Permissions: Run with sufficient read access; tool doesn't modify files.
-- Large Directories: Sync FS ops may be slow for millions of files—consider piping git ls-files for repos.
+- Large Directories: Sync FS ops may be slow for millions of files-consider piping git ls-files for repos.
 - WSL2/Windows Paths: Node handles mixed separators; use forward slashes in commands for consistency.
 
 ### Common mistakes

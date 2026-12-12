@@ -1,11 +1,11 @@
 # Architecture
 
 ## Module Layout (`src/`)
-- `cli.ts` — entrypoint (`#!/usr/bin/env node`); imports and calls `main()` from `index.ts`, catches errors, exits 1.
-- `index.ts` — `main()`: builds the `commander` Program, parses opts, sets up output stream (stdout or file), reads stdin paths, builds the project-root `ignore` instance from CWD `.gitignore`, then drives `processPath` for each input path. Owns JSON wrapper (`[` / `]`) and XML wrapper (`<documents>` / `</documents>`). Module-scope option flags (`OPT_RELATIVE`, `OPT_QUIET`, `OPT_MAX_FILES`, `OPT_MAX_SIZE`).
-- `walker.ts` — `walkDir()` (recursive) and `processPath()` (file-or-dir dispatch). Applies `.gitignore` (via `ignore` package when present, else local rule accumulation), `DEFAULT_IGNORES` + user `-i` patterns (fnmatch on basename), extension filter, `maxFiles` / `maxSize` limits, binary-file skipping. Calls into `printing.ts` per file.
-- `printing.ts` — formatters: `printDefault`, `printAsXml` (indexed `<document>` for LLM long context), `printAsMarkdown` (fenced blocks, auto language hint, backtick fencing extended when content contains backticks), `printAsJson`. `printPath` dispatches. `globalIndex` is reset via `resetDocumentIndex()` at start of each run.
-- `utils.ts` — `EXT_TO_LANG` map, `DEFAULT_IGNORES`, `BINARY_EXTENSIONS`, `isBinaryFile` (extension + 512-byte NUL/control-char sniff), `fnmatch` (`*`/`?`), `shouldIgnore` (basename match, dir-aware trailing slash), `readGitignore`, `addLineNumbers` (padded), `writeMultiLine`, `readPathsFromStdin` (whitespace or NUL).
+- `cli.ts` - entrypoint (`#!/usr/bin/env node`); imports and calls `main()` from `index.ts`, catches errors, exits 1.
+- `index.ts` - `main()`: builds the `commander` Program, parses opts, sets up output stream (stdout or file), reads stdin paths, builds the project-root `ignore` instance from CWD `.gitignore`, then drives `processPath` for each input path. Owns JSON wrapper (`[` / `]`) and XML wrapper (`<documents>` / `</documents>`). Module-scope option flags (`OPT_RELATIVE`, `OPT_QUIET`, `OPT_MAX_FILES`, `OPT_MAX_SIZE`).
+- `walker.ts` - `walkDir()` (recursive) and `processPath()` (file-or-dir dispatch). Applies `.gitignore` (via `ignore` package when present, else local rule accumulation), `DEFAULT_IGNORES` + user `-i` patterns (fnmatch on basename), extension filter, `maxFiles` / `maxSize` limits, binary-file skipping. Calls into `printing.ts` per file.
+- `printing.ts` - formatters: `printDefault`, `printAsXml` (indexed `<document>` for LLM long context), `printAsMarkdown` (fenced blocks, auto language hint, backtick fencing extended when content contains backticks), `printAsJson`. `printPath` dispatches. `globalIndex` is reset via `resetDocumentIndex()` at start of each run.
+- `utils.ts` - `EXT_TO_LANG` map, `DEFAULT_IGNORES`, `BINARY_EXTENSIONS`, `isBinaryFile` (extension + 512-byte NUL/control-char sniff), `fnmatch` (`*`/`?`), `shouldIgnore` (basename match, dir-aware trailing slash), `readGitignore`, `addLineNumbers` (padded), `writeMultiLine`, `readPathsFromStdin` (whitespace or NUL).
 
 ## Data Flow
 ```
