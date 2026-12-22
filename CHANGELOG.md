@@ -1,3 +1,9 @@
+## [2.2.14](https://github.com/truss44/files2prompt/compare/v2.2.13...v2.2.14) (2026-12-22)
+
+### Bug Fixes
+
+* **deps:** override semver to >=7.8.6 to patch ReDoS (GHSA-rfgr-cjwv-66j6) ([#110](https://github.com/truss44/files2prompt/issues/110)) ([610ec81](https://github.com/truss44/files2prompt/commit/610ec81c539b124179f06afa34f86264f5a776f6))
+
 ## [2.2.13](https://github.com/truss44/files2prompt/compare/v2.2.12...v2.2.13) (2026-12-12)
 
 ### Bug Fixes
