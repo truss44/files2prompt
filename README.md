@@ -3,7 +3,7 @@
 [![NPM Downloads](https://img.shields.io/npm/d18m/files2prompt)](https://www.npmjs.com/package/files2prompt)
 [![CI](https://github.com/truss44/files2prompt/actions/workflows/node.js.yml/badge.svg?branch=main)](https://github.com/truss44/files2prompt/actions)
 
-A cross-platform CLI tool to read files and directories, recursively process them (respecting `.gitignore` and custom ignores), and format their contents as structured prompts optimized for Large Language Models (LLMs) like Claude or GPT. Supports XML output tailored for long-context windows, Markdown code blocks, or a simple default format. Built with TypeScript for Node.js 18+; works on Windows, macOS, and Linux (including WSL2).
+A cross-platform CLI tool to read files and directories, recursively process them (respecting `.gitignore` and custom ignores), and format their contents as structured prompts optimized for Large Language Models (LLMs) like Claude or GPT. Supports XML output tailored for long-context windows, Markdown code blocks, or a simple default format. Built with TypeScript for Node.js 22+; works on Windows, macOS, and Linux (including WSL2).
 
 This is a Node.js/TypeScript application inspired by [files-to-prompt](https://github.com/simonw/files-to-prompt), with enhancements for LLM consumption (e.g., indexed XML documents for easy retrieval in prompts).
 
@@ -34,7 +34,7 @@ npx files2prompt-cli [options] [paths...]
 npx f2p-cli [options] [paths...]
 ```
 
-Requires Node.js 18+.
+Requires Node.js 22+.
 
 ## Quick Start
 
